@@ -1,4 +1,4 @@
-# Hi, I'm Nuray! 👋
+# Hi, I'm Nuray!👋🏻
 
 Marketing Specialist | Transitioning into Data Analytics
 I leverage my extensive background in digital and trade marketing to drive business growth through data-driven insights.
